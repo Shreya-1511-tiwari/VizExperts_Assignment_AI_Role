@@ -1,0 +1,272 @@
+{
+  "source_photo": "BG_00.png",
+  "marked_photo": "BG_00_annotated.jpg",
+  "overview": {
+    "parts_in_design": 32,
+    "missing_from_mount": 2,
+    "needs_manual_check": 2,
+    "seen_at_mount": 4,
+    "insufficient_view": 24
+  },
+  "findings": {
+    "missing_from_mount": [
+      {
+        "photo_label": 30,
+        "part_name": "Bolts_M8_2",
+        "observation": "Smaller circular bore at mounting site",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 12172
+      },
+      {
+        "photo_label": 31,
+        "part_name": "Bolts_M8_1",
+        "observation": "Smaller circular bore at mounting site",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 12333
+      }
+    ],
+    "needs_manual_check": [
+      {
+        "photo_label": 15,
+        "part_name": "Bolts_M10_5",
+        "observation": "Insufficient independent photo evidence",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 4292
+      },
+      {
+        "photo_label": 19,
+        "part_name": "Bolts_M10_1",
+        "observation": "Insufficient independent photo evidence",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 4752
+      }
+    ],
+    "seen_at_mount": [
+      {
+        "photo_label": 2,
+        "part_name": "Side cover-1",
+        "observation": "External perimeter supported by photo edges",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 543870
+      },
+      {
+        "photo_label": 28,
+        "part_name": "Bolts_M8_4",
+        "observation": "CAD-sized head boundary",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 11937,
+        "fit_preview": {
+          "center_shift_px": {
+            "x": -3.01,
+            "y": 0.03
+          },
+          "size_change_px": {
+            "width": 3.73,
+            "height": 4.36
+          }
+        }
+      },
+      {
+        "photo_label": 29,
+        "part_name": "Bolts_M8_3",
+        "observation": "CAD-sized head boundary",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 11617,
+        "fit_preview": {
+          "center_shift_px": {
+            "x": -3.16,
+            "y": 3.22
+          },
+          "size_change_px": {
+            "width": 3.89,
+            "height": 4.21
+          }
+        }
+      },
+      {
+        "photo_label": 32,
+        "part_name": "Box",
+        "observation": "External perimeter supported by photo edges",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 1683406
+      }
+    ],
+    "insufficient_view": [
+      {
+        "photo_label": 1,
+        "part_name": "Side cover 2",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      },
+      {
+        "photo_label": 3,
+        "part_name": "Large_washer-2",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      },
+      {
+        "photo_label": 4,
+        "part_name": "Large_washer-3",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 40
+      },
+      {
+        "photo_label": 5,
+        "part_name": "Large_washer-4",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 37
+      },
+      {
+        "photo_label": 6,
+        "part_name": "Large_washer-5",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      },
+      {
+        "photo_label": 7,
+        "part_name": "Large_washer-1",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 58
+      },
+      {
+        "photo_label": 8,
+        "part_name": "Small_Washer_2",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 1513
+      },
+      {
+        "photo_label": 9,
+        "part_name": "Small_Washer_1",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 1000
+      },
+      {
+        "photo_label": 10,
+        "part_name": "Nuts_M10_5",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      },
+      {
+        "photo_label": 11,
+        "part_name": "Nuts_M10_4",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 24
+      },
+      {
+        "photo_label": 12,
+        "part_name": "Nuts_M10_3",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      },
+      {
+        "photo_label": 13,
+        "part_name": "Nuts_M10_2",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      },
+      {
+        "photo_label": 14,
+        "part_name": "Nuts_M10_1",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 60
+      },
+      {
+        "photo_label": 16,
+        "part_name": "Bolts_M10_4",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 1746
+      },
+      {
+        "photo_label": 17,
+        "part_name": "Bolts_M10_3",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 787
+      },
+      {
+        "photo_label": 18,
+        "part_name": "Bolts_M10_2",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      },
+      {
+        "photo_label": 20,
+        "part_name": "Nuts_M8_6",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      },
+      {
+        "photo_label": 21,
+        "part_name": "Nuts_M8_5",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 66
+      },
+      {
+        "photo_label": 22,
+        "part_name": "Nuts_M8_4",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 122
+      },
+      {
+        "photo_label": 23,
+        "part_name": "Nuts_M8_3",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 129
+      },
+      {
+        "photo_label": 24,
+        "part_name": "Nuts_M8_2",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 2267
+      },
+      {
+        "photo_label": 25,
+        "part_name": "Nuts_M8_1",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 30
+      },
+      {
+        "photo_label": 26,
+        "part_name": "Bolts_M8_6",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      },
+      {
+        "photo_label": 27,
+        "part_name": "Bolts_M8_5",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      }
+    ]
+  },
+  "image_alignment": {
+    "working_size_px": {
+      "width": 1200,
+      "height": 900
+    },
+    "outline_agreement": 0.96
+  }
+}

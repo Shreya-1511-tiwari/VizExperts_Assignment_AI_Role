@@ -1,0 +1,281 @@
+{
+  "source_photo": "BG_00.png",
+  "marked_photo": "BG_00_annotated.jpg",
+  "overview": {
+    "parts_in_design": 32,
+    "missing_from_mount": 0,
+    "needs_manual_check": 5,
+    "seen_at_mount": 9,
+    "insufficient_view": 18
+  },
+  "findings": {
+    "missing_from_mount": [],
+    "needs_manual_check": [
+      {
+        "photo_label": 22,
+        "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+        "observation": "Insufficient independent photo evidence",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 20258
+      },
+      {
+        "photo_label": 23,
+        "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+        "observation": "Insufficient independent photo evidence",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 24811
+      },
+      {
+        "photo_label": 24,
+        "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+        "observation": "Insufficient independent photo evidence",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 30763
+      },
+      {
+        "photo_label": 25,
+        "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+        "observation": "Insufficient independent photo evidence",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 31493
+      },
+      {
+        "photo_label": 27,
+        "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+        "observation": "Insufficient independent photo evidence",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 3107
+      }
+    ],
+    "seen_at_mount": [
+      {
+        "photo_label": 2,
+        "part_name": "box",
+        "observation": "External perimeter supported by photo edges",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 2672169
+      },
+      {
+        "photo_label": 6,
+        "part_name": "large_washer_5",
+        "observation": "External perimeter supported by photo edges",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 14443
+      },
+      {
+        "photo_label": 7,
+        "part_name": "large_washer_4",
+        "observation": "External perimeter supported by photo edges",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 25535
+      },
+      {
+        "photo_label": 8,
+        "part_name": "large_washer_3",
+        "observation": "External perimeter supported by photo edges",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 12775
+      },
+      {
+        "photo_label": 9,
+        "part_name": "large_washer_2",
+        "observation": "External perimeter supported by photo edges",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 17200
+      },
+      {
+        "photo_label": 10,
+        "part_name": "large_washer_1",
+        "observation": "External perimeter supported by photo edges",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 23418
+      },
+      {
+        "photo_label": 16,
+        "part_name": "M8_nuts_3",
+        "observation": "CAD-sized head boundary",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 6916,
+        "fit_preview": {
+          "center_shift_px": {
+            "x": 0.04,
+            "y": -2.95
+          },
+          "size_change_px": {
+            "width": 1.69,
+            "height": 2.57
+          }
+        }
+      },
+      {
+        "photo_label": 26,
+        "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+        "observation": "CAD-sized head boundary",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 20102,
+        "fit_preview": {
+          "center_shift_px": {
+            "x": -3.13,
+            "y": 3.01
+          },
+          "size_change_px": {
+            "width": -3.69,
+            "height": -3.77
+          }
+        }
+      },
+      {
+        "photo_label": 32,
+        "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+        "observation": "CAD-sized head boundary",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 5565,
+        "fit_preview": {
+          "center_shift_px": {
+            "x": -1.23,
+            "y": 2.47
+          },
+          "size_change_px": {
+            "width": 0.0,
+            "height": 0.0
+          }
+        }
+      }
+    ],
+    "insufficient_view": [
+      {
+        "photo_label": 1,
+        "part_name": "side_cover",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 4333
+      },
+      {
+        "photo_label": 3,
+        "part_name": "slanted_plate",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 358
+      },
+      {
+        "photo_label": 4,
+        "part_name": "small_washer_2",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 700
+      },
+      {
+        "photo_label": 5,
+        "part_name": "small_washer_1",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 531
+      },
+      {
+        "photo_label": 11,
+        "part_name": "M10_nuts_5",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 291
+      },
+      {
+        "photo_label": 12,
+        "part_name": "M10_nuts_4",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 211
+      },
+      {
+        "photo_label": 13,
+        "part_name": "M10_nuts_3",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 199
+      },
+      {
+        "photo_label": 14,
+        "part_name": "M10_nuts_2",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 72
+      },
+      {
+        "photo_label": 15,
+        "part_name": "M10_nuts_1",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 105
+      },
+      {
+        "photo_label": 17,
+        "part_name": "M8_nuts_6",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 267
+      },
+      {
+        "photo_label": 18,
+        "part_name": "M8_nuts_5",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 114
+      },
+      {
+        "photo_label": 19,
+        "part_name": "M8_nuts_4",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 84
+      },
+      {
+        "photo_label": 20,
+        "part_name": "M8_nuts_1",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 394
+      },
+      {
+        "photo_label": 21,
+        "part_name": "M8_nuts_2",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 109
+      },
+      {
+        "photo_label": 28,
+        "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+        "observation": "Too little resolved geometry",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 18
+      },
+      {
+        "photo_label": 29,
+        "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      },
+      {
+        "photo_label": 30,
+        "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      },
+      {
+        "photo_label": 31,
+        "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+        "observation": "No visible CAD pixels",
+        "cad_node_id": 0,
+        "visible_mask_area_px": 0
+      }
+    ]
+  },
+  "image_alignment": {
+    "working_size_px": {
+      "width": 1200,
+      "height": 900
+    },
+    "outline_agreement": 0.894
+  }
+}
